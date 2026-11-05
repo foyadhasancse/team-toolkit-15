@@ -14,7 +14,12 @@ I am interested in software development and teamwork.
 - Python (Beginner)
 - Git & GitHub (Beginner)
 - Problem Solving
-
+  
+## My Interests
+- Software Engineering
+- Web Development
+- Problem Solving
+- Learning New Technologies
 
 ## My Assigned Features
 1. Feature 1
