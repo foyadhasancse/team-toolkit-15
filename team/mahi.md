@@ -6,6 +6,11 @@
 - **Role:** Developer
 - **Team Number:** 15
 
+## Skills
+- Python (Beginner)
+- Git & GitHub (Beginner)
+- Problem Solving
+
 
 
 
