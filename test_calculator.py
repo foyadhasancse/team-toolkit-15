@@ -4,3 +4,4 @@ def test_addition():
 
 def test_subtraction():
     assert subtract(10, 5) == 5
+
