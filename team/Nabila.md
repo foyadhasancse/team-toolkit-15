@@ -24,7 +24,13 @@ I am interested in software development and teamwork.
 ## My Assigned Features
 1. Feature 1
 
-
+## Hobbies & Interests
+- Exploring new technologies.
+- Learning programming.
+- Reading books and articles.
+- Listening to music.
+- Solving puzzles and challenges.
+  
 ## Learning Goals
 - Improve my Python programming skills.
 - Understand collaborative development.
