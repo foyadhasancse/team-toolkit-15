@@ -12,6 +12,7 @@
 - Problem Solving
 
 
-
-
+## My Contributions
+- Worked on the Team Toolkit project.
+- Contributed features using Git branches and Pull Requests.
 
