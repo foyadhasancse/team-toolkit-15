@@ -22,3 +22,6 @@ def test_division_by_zero():
 
 def test_percentage():
     assert percentage(200, 15) == 30
+
+def test_power():
+    assert power(2, 3) == 8
