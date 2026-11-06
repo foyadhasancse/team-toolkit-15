@@ -1,2 +1,1 @@
-This rules is created by supty.
-and MAHI
+This rules is created by CATT.
