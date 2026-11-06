@@ -1,4 +1,5 @@
 
+
 def main():
     while True:
         print("\n===== Python Calculator =====")
@@ -32,4 +33,14 @@ def add(x, y):
 
 def subtract(x, y):
     return x - y
-calculator.py
+
+
+def multiply(x, y):
+    return x * y
+
+
+def divide(x, y):
+    if y == 0:
+        raise ValueError("Cannot divide by zero.")
+
+    return x / y
