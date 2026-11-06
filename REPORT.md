@@ -18,7 +18,7 @@ routine is designed by me
 
 ## Part 6 Screenshots
 
-Add the Google Drive link containing the Part 6 screenshots here: **[Paste Drive link here]**. Set the sharing permission so the instructor can view the files.
+Add the Google Drive link containing the Part 6 screenshots here: **[ (https://drive.google.com/drive/folders/1iCZfr3oLPcgbeIQDlijC1uZNyRsGCzU0?usp=sharing) ]**. Set the sharing permission so the instructor can view the files.
 
 ## Project Deliverables
 
