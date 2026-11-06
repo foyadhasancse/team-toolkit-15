@@ -1,4 +1,5 @@
 
+
 def main():
     while True:
         print("\n===== Python Calculator =====")
@@ -47,9 +48,14 @@ def divide(x, y):
   
 def power(x, y):
     return x ** y
-
-
-
+  
 
 def percentage(value, percent):
     return value * percent / 100
+  
+  
+  def sqrt_value(x):
+    if x < 0:
+        raise ValueError("Square root is not defined for negative numbers.")
+
+    return x ** 0.5
