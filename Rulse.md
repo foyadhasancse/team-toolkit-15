@@ -1,1 +1,1 @@
-This rules is created by me.
+This rules is created by supty.
