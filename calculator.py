@@ -1,10 +1,3 @@
-def add(x, y):
-    return x + y
-
-
-def subtract(x, y):
-    return x - y
-calculator.py
 
 def main():
     while True:
@@ -30,4 +23,13 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+     main()
+
+
+def add(x, y):
+    return x + y
+
+
+def subtract(x, y):
+    return x - y
+calculator.py
