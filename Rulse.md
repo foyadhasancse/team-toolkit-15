@@ -1,1 +1,1 @@
-This rules is created by CATT.
+This rules is created by CATTYMAKA.
