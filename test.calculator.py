@@ -19,3 +19,6 @@ def test_division_by_zero():
         assert False
     except ValueError:
         assert True
+
+def test_percentage():
+    assert percentage(200, 15) == 30
